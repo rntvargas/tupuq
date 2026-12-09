@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Tupuq: risk-controlled walltime limits for HPC batch jobs"
+abstract: >-
+  Tupuq turns runtime predictions into walltime limits for batch jobs whose
+  kill rate is controlled online under delayed, outcome-dependent feedback,
+  and evaluates them by leakage-safe trace replay and closed-loop
+  FCFS + EASY-backfilling simulation.
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/rntvargas/tupuq"
+authors:
+  - family-names: Quispe-Vargas
+    given-names: Renato
+    orcid: "https://orcid.org/0009-0005-2367-7852"
+    affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+keywords:
+  - HPC
+  - batch scheduling
+  - walltime prediction
+  - conformal prediction
+  - backfilling
+  - Slurm
