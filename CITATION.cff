@@ -8,6 +8,8 @@ abstract: >-
   FCFS + EASY-backfilling simulation.
 type: software
 version: 0.1.0
+date-released: "2026-12-09"
+doi: 10.5281/zenodo.25027866
 license: MIT
 repository-code: "https://github.com/rntvargas/tupuq"
 authors:

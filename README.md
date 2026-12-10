@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/rntvargas/tupuq/actions/workflows/ci.yml/badge.svg)](https://github.com/rntvargas/tupuq/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25027866.svg)](https://doi.org/10.5281/zenodo.25027866)
 
 Users of batch systems ask for far more time than their jobs use. Schedulers
 plan around those requests, so inflated requests hide idle processors from
@@ -129,7 +130,8 @@ job completes.
 
 On four public traces (SDSC-SP2, CTC-SP2, HPC2N, SDSC-BLUE) with a 5 % target,
 the quantile tracker killed 4.96–5.07 % of jobs, while split conformal
-calibration fitted once reached 7.7 % and rolling conformal 6.2 %. The tracker
+calibration fitted once reached up to 7.7 % (SDSC-BLUE) and rolling conformal
+up to 6.2 % (HPC2N). The tracker
 controls the long-run rate; short stretches can still be worse, for example
 during bursts of near-identical jobs.
 
@@ -176,7 +178,8 @@ direct implementation of EASY backfilling.
 ## Citing
 
 If you use Tupuq, please cite it using the metadata in
-[CITATION.cff](CITATION.cff).
+[CITATION.cff](CITATION.cff). The archived release is
+[doi:10.5281/zenodo.25027866](https://doi.org/10.5281/zenodo.25027866).
 
 ## License
 
